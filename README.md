@@ -7,7 +7,7 @@ Where the creativity is endless for me
 <a href="https://xlumstaty.site">xlumstaty.site</a>
 
 ## OS I use
-<img src="https://skillicons.dev/icons?i=windows,linux" />
+<img src="[https://skillicons.dev/icons?i=linux,arch,mint]" />
 
 ## Web Servers
 <img src="https://skillicons.dev/icons?i=nginx" />
