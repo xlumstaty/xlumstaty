@@ -7,6 +7,7 @@ Welcome to the official GitHub page of XLUMSTATY.
 Where the creativity is endless for me
 
 HTNL CSS backend dev since 2024
+Certified Linux User
 
 ## Status Still learning
 
