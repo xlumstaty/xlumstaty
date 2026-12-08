@@ -6,7 +6,7 @@ Alias = XLUSS, Pathetic Prod (producer alias)
 Welcome to the official GitHub page of XLUMSTATY.
 Where the creativity is endless for me
 
-HTNL CSS backend dev since 2024
+HTML CSS backend dev since 2024
 
 Certified Linux User
 
