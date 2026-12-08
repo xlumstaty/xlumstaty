@@ -8,6 +8,3 @@ Where the creativity is endless for me
 
 ## OS I use
 <img src="https://skillicons.dev/icons?i=linux,debian,arch,mint" />
-
-## Web Servers
-<img src="https://skillicons.dev/icons?i=apache2" />
