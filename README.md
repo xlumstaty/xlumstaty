@@ -1,4 +1,7 @@
 ## XLUMSTATY'S ULTIMATE BACKDOOR (DUN DUN DUNNNNNN)
+Prounciation: Ex Lum (not Loom sounds more a) Stah Tee
+
+Alias = XLUSS, Pathetic Prod (producer alias)
 
 Welcome to the official GitHub page of XLUMSTATY.
 Where the creativity is endless for me
