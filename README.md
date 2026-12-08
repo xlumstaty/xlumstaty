@@ -10,4 +10,4 @@ Where the creativity is endless for me
 <img src="https://skillicons.dev/icons?i=linux,debian,arch,mint" />
 
 ## Web Servers
-<img src="https://skillicons.dev/icons?i=apache" />
+<img src="https://skillicons.dev/icons?i=apache2" />
