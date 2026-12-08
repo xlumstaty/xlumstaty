@@ -3,6 +3,10 @@
 Welcome to the official GitHub page of XLUMSTATY.
 Where the creativity is endless for me
 
+HTNL CSS backend dev since 2024
+
+## Status Still learning
+
 ## Personal Site
 <a href="https://xlumstaty.site">xlumstaty.site</a>
 
